@@ -12,6 +12,19 @@ export function AppCard({ app }: { app: App }) {
     "--app-color": app.color,
   } as CSSProperties;
 
+  const badge = app.status === "live"
+    ? "bg-[#e7f7ee] text-[#1f8a55] dark:bg-[color-mix(in_oklab,#23b76f_18%,transparent)] dark:text-[#46c98d]"
+    : app.status === "pending"
+      ? "bg-[#fdf0e2] text-[#b4701a] dark:bg-[color-mix(in_oklab,#f08c23_18%,transparent)] dark:text-[#f5a94a]"
+      : "bg-muted text-muted-foreground";
+
+  const badgeLabel =
+    app.status === "live"
+      ? "Live"
+      : app.status === "pending"
+        ? "Pending"
+        : "Coming soon";
+
   return (
     <Link
       href={href}
@@ -28,8 +41,10 @@ export function AppCard({ app }: { app: App }) {
           <Icon className="size-6" strokeWidth={1.8} />
         </span>
         {!app.appUrl && (
-          <span className="rounded-full bg-muted px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-muted-foreground">
-            Coming soon
+          <span
+            className={`rounded-full px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider ${badge}`}
+          >
+            {badgeLabel}
           </span>
         )}
       </div>

@@ -13,8 +13,13 @@ export type App = {
   softColor: string;
   featured?: boolean;
   /**
+   * "live" — published and linked, "pending" — in development,
+   * undefined — planned ("Coming soon").
+   */
+  status?: "live" | "pending";
+  /**
    * Paste the real link to this app's dashboard/signup page.
-   * If empty, the card links to "#" with a "Coming soon" badge.
+   * If empty, the card links to "#" with a status badge.
    */
   appUrl?: string;
 };
@@ -31,19 +36,6 @@ export const appCategories = [
 
 export const apps: App[] = [
   {
-    id: "sits-helpdesk",
-    name: "SITS HelpDesk",
-    category: "IT Operations",
-    tagline: "Support ticketing that never sleeps",
-    description:
-      "A helpdesk SaaS your team and customers will actually enjoy. Tickets, SLAs, knowledge base and satisfaction scores in one clean dashboard.",
-    features: ["Ticket automation", "SLA tracking", "Knowledge base", "CSAT surveys"],
-    icon: "headset",
-    color: "#e31e62",
-    softColor: "#fbe8ef",
-    featured: true,
-  },
-  {
     id: "sits-inventory",
     name: "SITS Inventory",
     category: "Business",
@@ -55,7 +47,22 @@ export const apps: App[] = [
     color: "#167df0",
     softColor: "#e8f1fd",
     featured: true,
+    status: "live",
     appUrl: inventoryBaseUrl,
+  },
+  {
+    id: "sits-helpdesk",
+    name: "SITS HelpDesk",
+    category: "IT Operations",
+    tagline: "Support ticketing that never sleeps",
+    description:
+      "A helpdesk SaaS your team and customers will actually enjoy. Tickets, SLAs, knowledge base and satisfaction scores in one clean dashboard.",
+    features: ["Ticket automation", "SLA tracking", "Knowledge base", "CSAT surveys"],
+    icon: "headset",
+    color: "#e31e62",
+    softColor: "#fbe8ef",
+    featured: true,
+    status: "pending",
   },
   {
     id: "sits-pulse",
@@ -69,6 +76,7 @@ export const apps: App[] = [
     color: "#23b76f",
     softColor: "#e7f7ee",
     featured: true,
+    status: "pending",
   },
   {
     id: "sits-vault",
@@ -82,6 +90,7 @@ export const apps: App[] = [
     color: "#7c6cf2",
     softColor: "#efecfd",
     featured: true,
+    status: "pending",
   },
   {
     id: "sits-guard",
@@ -94,6 +103,7 @@ export const apps: App[] = [
     icon: "shield",
     color: "#f08c23",
     softColor: "#fdf0e2",
+    status: "pending",
   },
   {
     id: "sits-ledger",

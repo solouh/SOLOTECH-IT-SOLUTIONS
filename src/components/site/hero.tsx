@@ -121,9 +121,21 @@ export function Hero() {
                   >
                     <Icon className="size-5.5" strokeWidth={1.9} />
                   </span>
-                  <h3 className="mt-4 font-heading text-[15px] font-semibold tracking-tight text-foreground">
-                    {app.name}
-                  </h3>
+                  <div className="mt-4 flex items-center gap-2">
+                    <h3 className="font-heading text-[15px] font-semibold tracking-tight text-foreground">
+                      {app.name}
+                    </h3>
+                    {app.status === "live" && (
+                      <span className="rounded-full bg-[#e7f7ee] px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider text-[#1f8a55] dark:bg-[color-mix(in_oklab,#23b76f_18%,transparent)] dark:text-[#46c98d]">
+                        Live
+                      </span>
+                    )}
+                    {app.status === "pending" && (
+                      <span className="rounded-full bg-[#fdf0e2] px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider text-[#b4701a] dark:bg-[color-mix(in_oklab,#f08c23_18%,transparent)] dark:text-[#f5a94a]">
+                        Pending
+                      </span>
+                    )}
+                  </div>
                   <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
                     {app.tagline}
                   </p>
