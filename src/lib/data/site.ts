@@ -4,13 +4,13 @@ export const site = {
   tagline: "Technology that moves your business forward.",
   description:
     "SOLOTECH Information Technology Solutions (SITS) is a full-stack IT company delivering web development, custom software, managed IT support, networking, cloud and cybersecurity solutions.",
-  email: "info@solotech-its.com",
+  email: "michaelangelocapearanding@gmail.com",
   phone: "+63 (02) 8123 4567",
-  mobile: "+63 917 123 4567",
+  mobile: "+63 92 7526 7141",
   address: {
-    line1: "Unit 501, Solotech Tower",
-    line2: "88 Tech Avenue, Business District",
-    city: "Manila, Philippines 1200",
+    line1: "Looc purok 5a",
+    line2: "Looc purok 5a",
+    city: "Villanueva Misamis Oriental",
   },
   hours: [
     { days: "Monday – Friday", time: "8:00 AM – 6:00 PM" },

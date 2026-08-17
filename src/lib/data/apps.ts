@@ -41,7 +41,7 @@ export const apps: App[] = [
     category: "Business",
     tagline: "Real-time stock control, zero spreadsheets",
     description:
-      "Track products across every warehouse, automate reorders and run your entire inventory operation from one app — synced to your storefront.",
+      "We all need tools that work seamlessly, without issues or unnecessary problems. That’s why SITS Inventory is built to handle the complex parts for you—so you can focus on what you do best, while we take care of the rest.",
     features: ["Multi-warehouse", "Barcode & QR", "Auto reorder points", "Storefront sync"],
     icon: "boxes",
     color: "#167df0",
