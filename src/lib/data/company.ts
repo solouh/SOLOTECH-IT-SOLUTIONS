@@ -31,61 +31,31 @@ export const testimonials = [
 
 export const team = [
   {
-    name: "Miguel Solano",
-    role: "Founder & CEO",
-    bio: "Two decades in enterprise IT. Leads strategy and client partnerships.",
-    initials: "MS",
-  },
-  {
-    name: "Ariane Cruz",
-    role: "Head of Security",
-    bio: "CISSP-certified. Oversees every audit, test and incident response.",
-    initials: "AC",
-  },
-  {
-    name: "Renz Valdez",
-    role: "Lead Web Developer",
-    bio: "Full-stack architect with 10+ years shipping web apps at scale.",
-    initials: "RV",
-  },
-  {
-    name: "Carlo Reyes",
-    role: "Service Delivery Manager",
-    bio: "Keeps SLAs honest and clients happy across all support contracts.",
-    initials: "CR",
+    name: "Michael Angelo Aranding",
+    role: "Lead Developer",
+    bio: "Two decades in IT. Finds strategy and client partnerships.",
+    initials: "MA",
   },
 ];
 
 export const timeline = [
   {
-    year: "2013",
-    title: "SITS is founded",
+    year: "2024",
+    title: "SITS Is Planned",
     description:
-      "SOLOTECH Information Technology Solutions opens with three engineers and a workshop-turned-office, focused on computer repair and networking.",
-  },
-  {
-    year: "2016",
-    title: "First 100 business clients",
-    description:
-      "Managed IT support contracts become our backbone, and we hire our first dedicated helpdesk team.",
-  },
-  {
-    year: "2019",
-    title: "Software & cloud division launches",
-    description:
-      "We begin building custom business systems and helping clients migrate to the cloud — our first million-peso project ships.",
-  },
-  {
-    year: "2022",
-    title: "Cybersecurity practice",
-    description:
-      "A dedicated security team joins SITS, delivering audits, hardening and 24/7 monitoring for regulated industries.",
+      "SoloTech Information Technology Solutions began as a vision from a solo developer. From the very start, every functionality had to be carefully planned, accountable, and thoughtfully considered to ensure that each feature contributed to a reliable and scalable system.",
   },
   {
     year: "2025",
-    title: "Expanding nationwide",
+    title: "SITS In Process",
     description:
-      "Regional offices open and our online inventory store launches, making enterprise-grade hardware accessible to every business.",
+      "As a solo developer, it’s easy to feel lost without clear guidelines or direction. Having a framework to follow is essential—otherwise, you risk building without purpose or heading into uncertainty. Eventually, I gathered the courage to push forward, collecting the requirements needed to make this vision real. Along the way, I faced multiple rejections from different technologies, yet I kept striving to keep the project alive. I went through the process of securing DTI registration and other certifications, determined to build a foundation strong enough to sustain and grow SoloTech Information Technology Solutions.",
+  },
+  {
+    year: "2026",
+    title: "SITS Execution",
+    description:
+      "And now, it has finally been accomplished—we have created our first product, StockFlow. Designed by a solo developer, this platform gives business owners, especially solo entrepreneurs, the advantage of managing their inventory with ease and precision. StockFlow is just the beginning; more tools and products are already in the pipeline, each built to empower businesses with practical, scalable solutions. Not only that, but we thoroughly assess both the needs and wants of our users. We strive to remain as flexible as possible, ensuring you’re never limited by rigid systems or left confused by overwhelming features. Our goal is to provide solutions that adapt to you, not the other way around.",
   },
 ];
 

@@ -4,8 +4,6 @@ import { CTABanner } from "@/components/site/cta-banner";
 import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 import { Reveal, Stagger, StaggerItem } from "@/components/site/reveal";
 import { team, timeline, values } from "@/lib/data/company";
-import { stats } from "@/lib/data/site";
-import { Counter } from "@/components/site/counter";
 
 export default function AboutPage() {
   return (
@@ -48,27 +46,6 @@ export default function AboutPage() {
                     rule never changed: we only ship work we&apos;re proud to
                     put our name on.
                   </p>
-                </div>
-              </Reveal>
-              <Reveal delay={0.15}>
-                <div className="mt-9 grid grid-cols-2 gap-4 sm:grid-cols-4 lg:grid-cols-2 xl:grid-cols-4">
-                  {stats.map((stat) => (
-                    <div
-                      key={stat.label}
-                      className="rounded-xl p-4 text-center card-hover"
-                    >
-                      <div className="font-heading text-2xl font-bold text-sits-pink">
-                        <Counter
-                          value={stat.value}
-                          suffix={stat.suffix}
-                          decimals={stat.decimals ?? 0}
-                        />
-                      </div>
-                      <div className="mt-1 text-[11px] leading-tight text-muted-foreground">
-                        {stat.label}
-                      </div>
-                    </div>
-                  ))}
                 </div>
               </Reveal>
             </div>
